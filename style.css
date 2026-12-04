@@ -1,12 +1,23 @@
-li {
+body {
+    background-color: #1e1e2e;
+    background-image: url('fon.jpg.jpg');
+    background-size: cover;
     color: white;
-    margin-bottom: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
 }
 
-p {
-    color: white;
+h1 {
+    color: gold;
 }
 
-a {
+h2 {
     color: cyan;
+}
+
+button {
+    background-color: crimson;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
 }
