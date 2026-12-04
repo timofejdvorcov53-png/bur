@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>вход</h2>
+<input id="nomer" placeholder="твой номер телефона">
+<button id="voiti">войти</button>
+
+<p><a href="dnevnik.html"><button>вход в дневник</button></a></p>
+
+<script>
+    const pole = document.getElementById('nomer');
+    const vhod = document.getElementById('voiti');
+
+    vhod.addEventListener('click', registruy);
+
+    function registruy() {
+        const nomer = pole.value;
+
+       if (nomer.length === 0) {
+    alert('впишите номер');
+    return;
+}
+
+if (nomer.length !== 11) {
+    alert('такого номера нет');
+    return;
+}
+
+        localStorage.setItem('nomer', nomer);
+        location.href = 'dnevnik.html';
+    }
+</script>
+</body>
+
+
+</html>

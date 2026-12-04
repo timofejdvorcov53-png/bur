@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>дневник</title>
+    <link rel="stylesheet" href="eqweweqe.css">
+</head>
+<body>
+    <h1>мой дневник</h1>
+
+    <h2>оценки</h2>
+    <ul>
+        <li>математика — 5</li>
+        <li>информатика — 5</li>
+        <li>физкультура — 5 (а куда деваться)</li>
+    </ul>
+
+    <h2>заметки</h2>
+    <p>сегодня сделал свой первый сайт с двумя страницами. кнопка «да» всё ещё убегает.</p>
+
+    <p><a href="index.html"><button>назад</button></a></p>
+<button id="da">нажми если пчелок не уважаешь</button>
+<script>
+    const knopka = document.getElementById("da")
+        knopka.addEventListener('mouseover', begi);
+    function begi(){
+        knopka.style.position = 'fixed';
+        knopka.style.left = Math.random() * 80 + '%';
+        knopka.style.top = Math.random() * 80 + '%';
+        const pole = document.getElementById('nomer');
+const vhod = document.getElementById('voiti');
+
+vhod.addEventListener('click', registruy);
+
+function registruy() {
+    const nomer = pole.value;
+
+    if (nomer.length !== 11) {
+        alert('номер должен быть из 11 цифр, как 89501234567');
+        return;
+    }
+
+    localStorage.setItem('nomer', nomer);
+    location.href = 'dnevnik.html';
+}
+
+    }
+    </script>
+
+
+
+
+</body>
+</html>
